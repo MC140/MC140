@@ -32,7 +32,7 @@ Audience tag: For everyone
 Title: The example: three invoices issued in March
 Subtitle: A fictional company bills its customers in March 2026. We check what it has collected by April 5.
 
-Left (x 0.6, 7.3 in wide): heading "What the data shows" 18 pt bold, then an editable table, 15 pt, amounts right-aligned, Total row bold:
+Left (x 0.6, 7.3 in wide): heading "What the data shows" 18 pt bold, then an editable table, 14 pt, column widths 1.0 / 1.0 / 1.5 / 1.2 / 1.2 / 1.4 in, headers on one line, amounts right-aligned, Total row bold:
 Invoice | Region | Invoice value | Received | Refunded | Net receipts
 A | North | $200 | $200 | $0 | $200
 B | South | $150 | $150 | $30 | $120
