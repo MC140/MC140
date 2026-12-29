@@ -8,6 +8,60 @@ This page has everything needed to rebuild the 26-slide deck with Copilot in Pow
 
 All data in this guide is fictional.
 
+## Update: add context before the problem slide
+
+For a deck that is already built. Afterwards the order is: cover, semantic layer definition, example data, the problem, then the rest. The deck has 27 slides.
+
+**Step 1.** In the slide panel, drag slide 4 ("A semantic layer gives data a shared business meaning") to sit right after the cover. Open it, then send:
+
+~~~text
+Edit this slide only (the "A semantic layer gives data a shared business meaning" slide, now slide 2). Keep its layout, diagram, colours, fonts and sizes. Change only this text.
+
+Section label: Start here
+Subtitle: A shared data model that defines what each row means, how metrics work, and who sees what.
+
+Speaker notes: A semantic layer is a shared data model that gives source data business meaning. It is not a product name. It sits between the source data and every tool that reads it, and it answers four questions once: what a row means, how each metric is calculated, which comparisons are valid, and who can see what. In Databricks it is usually made of governed views, tables, and metric views in Unity Catalog. Next, we look at the small example used through the deck.
+~~~
+
+**Step 2.** Add the example data slide:
+
+~~~text
+Add a new slide after slide 2. Match the frame, fonts and colours of the other slides in this deck.
+Section label: Start here
+Audience tag: For everyone
+Title: The example: three invoices issued in March
+Subtitle: A fictional company bills its customers in March 2026. We check what it has collected by April 5.
+
+Left (x 0.6, 7.3 in wide): heading "What the data shows" 18 pt bold, then an editable table, 15 pt, amounts right-aligned, Total row bold:
+Invoice | Region | Invoice value | Received | Refunded | Net receipts
+A | North | $200 | $200 | $0 | $200
+B | South | $150 | $150 | $30 | $120
+C | North | $100 | $0 | $0 | $0
+Total | | $450 | $350 | $30 | $320
+Under the table, 15 pt Grey: "A was paid in two parts and B was partly refunded, which matters on the next slide. A cancelled $60 invoice is left out."
+
+Right (x 8.3, 4.43 in wide): heading "What the terms mean" 18 pt bold, then three stacked Light green cards. Each has a bold Green name on the left, a bold number on the right, and 15 pt text below:
+Invoice value | $450 | The amount billed to customers on March invoices, without cancelled ones.
+Net receipts | $320 | Money received for those invoices, less refunds, up to April 5.
+Collection rate | 71.11% | The share of billed money collected: net receipts ÷ invoice value.
+
+Takeaway bar: Correct answer: $320 ÷ $450 = 71.11%. Keep this number in mind for the next slide.
+
+Speaker notes: All data is fictional. The company billed $450 on three March invoices. By April 5 it had received $350 and refunded $30, so it kept $320. Net receipts divided by invoice value gives the collection rate, 71.11%. On the next slide, two reports use this same data and only one gets it right.
+~~~
+
+**Step 3.** Tidy the next two slides:
+
+~~~text
+Edit two slides. Keep their layout, colours, fonts and sizes. Change only this text.
+
+Slide 4, "The same question can return two different answers":
+Subtitle: The same three invoices give two different collection rates. Both queries run without an error.
+
+Slide 5, "Five rules, then read the parts you need":
+In the "What to read" list, change the text beside Understand to: Who owns each rule
+~~~
+
 ## Setup
 
 ~~~text
