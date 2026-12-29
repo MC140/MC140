@@ -476,24 +476,46 @@ Create slide 16. Use the Setup rules.
 Part label: Part 4: Publish and protect
 Audience tag: For everyone
 Title: Protect data in the catalog, at three levels
-Subtitle: Set access once in Unity Catalog, then test what each reader group really sees.
+Subtitle: Assign people to groups, grant access by role, then test what each group really sees.
 
 Layout and content:
 Top: three equal Light green cards (each 3.85 x 2.05, y 2.05). Name 18 pt bold Green, question 16 pt bold Ink, text 15 pt:
-- Object | Who can open it? | Grant access to approved groups. Separate source readers, model builders, and report readers.
+- Object | Who can open it? | Grant access to role groups, not to individuals. Separate source readers, model builders, and report readers.
 - Row | Which records can they see? | A North-only reader sees North invoices only. Keep region in any restricted summary.
 - Column | Which values can they see? | Leave out customer email when people only need totals. If it is needed, restrict or mask it.
 Below: one full-width table, 15 pt (y 4.35).
 
 Table (column widths 3.6 / 8.5 in):
-Row or column control | Use it when
-Tag-based policy (ABAC) | The same rule applies to many tagged tables, such as masking all emails.
-Table filter or column mask | The rule is specific to one table, or only a few tables need it.
-Dynamic view | You already combine or reshape data and the rules depend on who is asking.
+Access control | Use it when
+Group grants (RBAC) | Everyone in a role needs the same tables, views, or metric views.
+Row filter or column mask | A role may open a table but should see only some rows or values.
+Dynamic view | You already combine or reshape data and the result depends on the reader's group.
 
-Takeaway bar: Metric views cannot carry these policies. Apply them to the source tables and test as the reader.
+Takeaway bar: RBAC decides who can open an object. Row and column rules decide what they see inside it.
 
-Speaker notes: Start with group grants, then add row and column controls. Policies cannot be attached to a metric view, so apply them to its source tables and test the whole path as the querying user. Avoid putting two different row filters on the same table for the same user, because Databricks blocks access in that case. Review inherited grants as well as direct ones.
+Speaker notes: This guide uses role-based access control. People get access through groups, not one by one. Group grants control who can open an object. Row filters, column masks, and dynamic views then check the reader's group to limit rows or values. Apply row and column rules to the source tables, not the metric view, and test as each group. Review group membership and inherited grants regularly.
+~~~
+
+**Already built slide 16 with the old ABAC version?** Send this instead:
+
+~~~text
+Edit slide 16 only. Keep the layout, colours, fonts and sizes. Change only the text below.
+
+Subtitle: Assign people to groups, grant access by role, then test what each group really sees.
+
+Object card text: Grant access to role groups, not to individuals. Separate source readers, model builders, and report readers.
+
+Replace the table with:
+Access control | Use it when
+Group grants (RBAC) | Everyone in a role needs the same tables, views, or metric views.
+Row filter or column mask | A role may open a table but should see only some rows or values.
+Dynamic view | You already combine or reshape data and the result depends on the reader's group.
+
+Takeaway bar: RBAC decides who can open an object. Row and column rules decide what they see inside it.
+
+Speaker notes: This guide uses role-based access control. People get access through groups, not one by one. Group grants control who can open an object. Row filters, column masks, and dynamic views then check the reader's group to limit rows or values. Apply row and column rules to the source tables, not the metric view, and test as each group. Review group membership and inherited grants regularly.
+
+Then, on slide 26, delete the link "Tag-based policy limits".
 ~~~
 
 ## Slide 17: Connect BI tools to the approved definition
@@ -740,7 +762,6 @@ Metric views and access:
 - Unity Catalog metric views: https://docs.databricks.com/aws/en/uc-semantics/metric-views/
 - Create a metric view: https://docs.databricks.com/aws/en/uc-semantics/metric-views/create
 - Row filters and column masks: https://docs.databricks.com/aws/en/data-governance/unity-catalog/filters-and-masks/
-- Tag-based policy limits: https://docs.databricks.com/aws/en/data-governance/unity-catalog/abac/requirements
 BI tools:
 - Metric views in external BI tools: https://docs.databricks.com/aws/en/uc-semantics/metric-views/bi-tools
 - Connect metric views to Power BI: https://docs.databricks.com/aws/en/partners/bi/power-bi/publish-metric-views
