@@ -80,7 +80,7 @@ Step | Rule | What you do | Why it matters | Read
 4 Protect | Limit access, then test as a reader | Grant access by group and test each one. | People see only what they should. | Read Part 4
 5 Release | Check results against known answers | Compare with totals you already trust. | You find errors before readers do. | Read Part 7
 
-Takeaway bar: Building dashboards or Power BI reports? Add Part 5. Building with Genie? Add Part 6.
+Takeaway bar: Next slide: which parts to read for your role.
 ~~~
 
 Then add the notes:
@@ -88,7 +88,44 @@ Then add the notes:
 ~~~text
 Add these speaker notes to the "Five rules to follow from request to release" slide, word for word.
 
-Read this slide from left to right as the path of one piece of work. When a request comes in, check for approved data first. When you design the model, agree what one row represents. In our example, skipping this step counted invoices twice and dropped the collection rate from 71.11% to 40.00%. Then define the KPI once, protect the data, and check the results before release. Each card shows which part of the guide to read. Parts 5 and 6 are only for people using BI tools or Genie.
+Read this slide from left to right as the path of one piece of work. When a request comes in, check for approved data first. When you design the model, agree what one row represents. In our example, skipping this step counted invoices twice and dropped the collection rate from 71.11% to 40.00%. Then define the KPI once, protect the data, and check the results before release. Each card shows which part of the guide to read. The next slide shows which parts to read for your role.
+~~~
+
+## Update: add the reading guide with the BI and Genie colours
+
+Goes right after the five rules slide. Send the five rules prompt first.
+
+~~~text
+Add a new slide right after "Five rules to follow from request to release". Match the frame, fonts and colours of the other slides.
+Section label: How to use this guide
+Audience tag: For everyone
+Title: Read the parts that match your role
+Subtitle: The colour tag at the top right of each slide shows who it is for.
+
+Use the exact Green, Blue and Purple of the existing "For everyone", "For BI teams" and "For Genie authors" tags.
+
+Layout: three panels, each with a solid colour header (0.55 in high, white text, name 18 pt bold, parts 15 pt) and a pale tint of the same colour below.
+- Left panel, Green (x 0.6, y 2.05, 6.4 x 4.2)
+- Top right panel, Blue (x 7.25, y 2.05, 5.48 x 2.0)
+- Bottom right panel, Purple (x 7.25, y 4.25, 5.48 x 2.0)
+Each row has a 0.46 in rounded square in the panel colour with a white bold number, then the part name 17 pt bold, with 15 pt Grey text below it.
+
+Left header: Everyone | Parts 1 to 4, and Part 7
+1 | Understand | Who owns each rule
+2 | Model | Reuse, row meaning, and joins
+3 | Define | One contract and one measure per KPI
+4 | Publish and protect | Stages, stored copies, and access
+7 | Release and run | Tests, fixes, and the checklist
+
+Top right header: BI teams | Add Part 5
+5 | Use it in BI | Connect dashboards and Power BI to the approved KPI, and check whose access applies.
+
+Bottom right header: Genie authors | Add Part 6
+6 | Use it in Genie | Give Genie business context, teach it to ask when unclear, and check access.
+
+Takeaway bar: Not using Genie? Skip Part 6. Nothing else in the guide depends on it.
+
+Speaker notes: Everyone starts with the green parts. BI teams add Part 5 and Genie authors add Part 6, because both tools read the same model. The same colours appear on the tag of every slide.
 ~~~
 
 ## Setup
