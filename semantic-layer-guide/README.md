@@ -128,6 +128,77 @@ Takeaway bar: Not using Genie? Skip Part 6. Nothing else in the guide depends on
 Speaker notes: Everyone starts with the green parts. BI teams add Part 5 and Genie authors add Part 6, because both tools read the same model. The same colours appear on the tag of every slide.
 ~~~
 
+## Update: match the request and build process
+
+For teams that request access to curated views, then build in their own catalog. In prompts 1 and 2, fill in the two names in [brackets] first.
+
+### 1. Five rules and ownership slides
+
+~~~text
+Edit two slides. Keep the layout, colours, fonts and sizes. Change only the text below.
+In my text, replace SOURCE with "[name of your source zone]" and TEAM CATALOG with "[name of your team's catalog]".
+
+Slide "Five rules to follow from request to release":
+Card 1, What you do: Request access to approved SOURCE views.
+Card 4, What you do: Set group access on what you publish.
+Card 4, Why it matters: Source approval covers you, not your readers.
+
+Slide "Put each rule in the layer that owns it", table column "Where it belongs":
+Row "Source codes and quality": SOURCE data team
+Row "Joins and reusable fields": TEAM CATALOG
+~~~
+
+### 2. Process slide
+
+~~~text
+Edit the slide "Move work through clear stages before people rely on it". Keep the layout, colours, fonts and sizes. Change only the text below.
+In my text, replace SOURCE with "[name of your source zone]" and TEAM CATALOG with "[name of your team's catalog]".
+
+Title: How data moves from request to report
+Subtitle: Reports, dashboards, and Genie should read only what is published in the last step.
+
+Top boxes (name | who does it, replacing the schema name | text):
+1 Curate | Data team | Cleans the data and registers approved SOURCE views in Unity Catalog.
+2 Request | Your team and governance | Ask for the views you need. Governance approves access.
+3 Build | Your team | Join views in TEAM CATALOG. Create a table only if a view is not enough.
+4 Publish | Your team | Release reviewed objects that BI reports and Genie can read.
+Show the "who does it" line in the normal deck font, not Courier New. Keep the lower half as it is.
+
+Takeaway bar: Access to a source view does not approve a new join, a stored copy, or new readers.
+
+Speaker notes: The data team curates the data and registers views in Unity Catalog. Your team requests access and governance approves it. You then build in your own catalog, for a BI report or a Genie Agent. Start with a view. Create a table only when you need a snapshot or a measured speed gain, and confirm that storing a copy is allowed. Only reviewed objects are published for reports and Genie.
+~~~
+
+### 3. Stored copy slide
+
+~~~text
+Edit the slide "Treat every stored copy as a new asset". Keep the layout, colours, fonts and sizes. Change only the text below.
+
+Subtitle: Joining source views into your own table creates a new asset. Answer four questions first.
+Card 1 text: Access to read a view may not include storing a copy. Confirm what, where, and how long.
+
+Add to the start of the speaker notes: A view in your catalog reads the source each time it is queried. A table is a copy that your team now owns, including its refresh, its access, and its corrections.
+~~~
+
+### 4. Access slide
+
+~~~text
+Edit the slide "Protect data in the catalog, at three levels". Keep the layout, colours, fonts and sizes. Change only the text below.
+
+Subtitle: Source access is approved through governance. You control access to what you build from it.
+Object card text: Grant each published object to approved groups. Source approval covers your team, not your readers.
+
+Replace the table with:
+Access control | Use it when
+Group grants (RBAC) | Everyone in a role needs the same published table, view, or metric view.
+Row filter or column mask | A role should see only part of a table you own. Not available on views.
+Dynamic view | You publish a view and the result depends on the reader's group.
+
+Takeaway bar: Your access was approved for your team. Set access again for the people who read what you build.
+
+Speaker notes: Governance already controls who can read the source views. This slide is about what your team publishes. On most compute, readers of your view need access to the view, not to the source behind it, so your grants decide who sees the data. Row filters and column masks work on tables, not views. If you publish a view and groups should see different rows or values, use a dynamic view. If you create a table, set its access from the start. Test as each reader group before release.
+~~~
+
 ## Setup
 
 ~~~text
