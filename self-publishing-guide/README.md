@@ -4,6 +4,25 @@ Builds a 23-slide deck that takes a report from desktop to production in eight s
 
 These prompts create a brand new PowerPoint. You do not need the old deck open.
 
+## Faster: all slides from one prompt
+
+1. Copy this whole page into a blank Word document and save it to OneDrive.
+2. Open a blank PowerPoint and Copilot. Type / and pick that Word file.
+3. Send this prompt with it:
+
+~~~text
+Create a brand new presentation in this blank file from the attached document. Do not use or edit any other presentation.
+Build all 23 slides, one for each "Slide" section, in the same order. Do not merge, skip, add or summarise slides.
+Follow "Setup, part 1" on every slide and "Setup, part 2" on slides 8 to 20. Ignore the lines in the document that tell you to wait or to add one slide at a time.
+Use the text word for word and include the speaker notes. Do not put the instructions themselves on the slides.
+~~~
+
+4. Compare the result with the preview. Fix a slide by opening it and sending: "Rebuild this slide only, using this:" followed by its block from this page. Leave out the first line of the block.
+
+If most slides come out wrong, start again in a new blank file and send the blocks one at a time.
+
+## One slide at a time
+
 1. In PowerPoint, select File, New, Blank Presentation. Save it with a new name.
 2. Open Copilot in that blank file and start a new chat.
 3. Send Setup part 1, then Setup part 2.
