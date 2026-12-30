@@ -50,16 +50,45 @@ Takeaway bar: Correct answer: $320 ÷ $450 = 71.11%. Keep this number in mind fo
 Speaker notes: All data is fictional. The company billed $450 on three March invoices. By April 5 it had received $350 and refunded $30, so it kept $320. Net receipts divided by invoice value gives the collection rate, 71.11%. On the next slide, two reports use this same data and only one gets it right.
 ~~~
 
-**Step 3.** Tidy the next two slides:
+**Step 3.** Tidy the problem slide:
 
 ~~~text
-Edit two slides. Keep their layout, colours, fonts and sizes. Change only this text.
+Edit one slide. Keep its layout, colours, fonts and sizes. Change only this text.
 
 Slide 4, "The same question can return two different answers":
 Subtitle: The same three invoices give two different collection rates. Both queries run without an error.
+~~~
 
-Slide 5, "Five rules, then read the parts you need":
-In the "What to read" list, change the text beside Understand to: Who owns each rule
+## Update: show how the five rules apply
+
+Rebuilds the five rules slide as a journey, with what to do and why it matters at each step.
+
+~~~text
+Rebuild the slide "Five rules, then read the parts you need". Remove its two lists and colour key. Match the fonts, colours and frame of the other slides in this deck.
+Section label: How to use this guide
+Audience tag: For everyone
+Title: Five rules to follow from request to release
+Subtitle: Each rule belongs to one step of your work. Together they keep every tool’s answer the same.
+Make the title box end before the audience tag, so it does not cover it.
+
+Layout: five equal columns (2.29 in wide, 0.17 in apart, x from 0.6). At y 2.05, a Green arrow shape pointing right (0.62 high) with the step number and name, 18 pt bold white. Under each arrow, a Light green card (y 2.8, 3.45 high) with, from top to bottom: the rule, 16 pt bold Deep green; "What you do", 14 pt bold Green, with its text, 14 pt; "Why it matters", 14 pt bold Green, with its text, 14 pt; and the "Read" line, 14 pt Grey, at the bottom. Line up each part across all five cards.
+
+Step | Rule | What you do | Why it matters | Read
+1 Start | Reuse approved data before you build | Look for an approved view first. | No second version of the same number. | Read Parts 1 and 2
+2 Model | Agree what one row represents | Write it down: “one row per invoice.” | Stops the double counting in Report B. | Read Part 2
+3 Define | Give each KPI one approved definition | Record the formula, dates, and owner. | Every tool gives the same answer. | Read Part 3
+4 Protect | Limit access, then test as a reader | Grant access by group and test each one. | People see only what they should. | Read Part 4
+5 Release | Check results against known answers | Compare with totals you already trust. | You find errors before readers do. | Read Part 7
+
+Takeaway bar: Building dashboards or Power BI reports? Add Part 5. Building with Genie? Add Part 6.
+~~~
+
+Then add the notes:
+
+~~~text
+Add these speaker notes to the "Five rules to follow from request to release" slide, word for word.
+
+Read this slide from left to right as the path of one piece of work. When a request comes in, check for approved data first. When you design the model, agree what one row represents. In our example, skipping this step counted invoices twice and dropped the collection rate from 71.11% to 40.00%. Then define the KPI once, protect the data, and check the results before release. Each card shows which part of the guide to read. Parts 5 and 6 are only for people using BI tools or Genie.
 ~~~
 
 ## Setup
