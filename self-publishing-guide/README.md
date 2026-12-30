@@ -2,7 +2,14 @@
 
 Builds a 23-slide deck that takes a report from desktop to production in eight steps, with a colour for each role.
 
-**How to use it.** Open a blank deck and Copilot. Send Setup parts 1 and 2 first. Then copy and send each slide block in order, in the same chat. Each block has a copy button in its top right corner.
+These prompts create a brand new PowerPoint. You do not need the old deck open.
+
+1. In PowerPoint, select File, New, Blank Presentation. Save it with a new name.
+2. Open Copilot in that blank file and start a new chat.
+3. Send Setup part 1, then Setup part 2.
+4. Send the slide blocks in order, one at a time, in the same chat. Each one adds one new slide at the end.
+
+Each block has a copy button in its top right corner.
 
 **Get slide 8 right first.** Slides 8 to 20 all copy its layout. Fix it before you send slide 9. If Copilot changes the layout later, right-click slide 8, choose Duplicate Slide, and ask Copilot to replace the text with the next block.
 
@@ -13,7 +20,8 @@ Words in [brackets] are yours to fill in. The reports and names in the examples 
 Send both setup parts before slide 1.
 
 ~~~text
-SETUP, PART 1. Apply these rules to every slide. Do not create anything yet. Wait for my next message.
+SETUP, PART 1. We are building a brand new presentation from scratch, in this blank file. Do not use, open or edit any other presentation. I will send one slide at a time.
+Apply these rules to every slide. Do not create anything yet. Wait for my next message.
 
 Size: 16:9 widescreen, 13.33 x 7.5 in. White background. Font: Arial only. Flat design: no photos, icons, stock art, gradients, shadows or animations.
 
@@ -66,7 +74,7 @@ The current step has the role colour with bold white text. The others are Light 
 ## Slide 1: Cover
 
 ~~~text
-Create slide 1, the cover. Use the Setup rules.
+Create slide 1, the cover, on the blank first slide of this new deck. Use the Setup rules.
 Full Deep green background. No frame, tag or footer.
 
 Left side: title at x 0.8, 46 pt bold white, two lines: "Publish your own Power BI reports". Under it, 19 pt white: "A step-by-step guide from your desktop to production". Bottom left, 14 pt white: "Power BI Center of Excellence".
@@ -83,7 +91,7 @@ Speaker notes: This guide shows how a team publishes its own Power BI reports. I
 ## Slide 2: One path from your desktop to production
 
 ~~~text
-Create slide 2. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 2. Do not change the other slides. Use the Setup rules.
 Section label: Start here
 Role tag: For everyone (Grey)
 Title: One path from your desktop to production
@@ -109,7 +117,7 @@ Speaker notes: Every report follows the same path. The developer builds it in th
 ## Slide 3: Find your role, then follow your steps
 
 ~~~text
-Create slide 3. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 3. Do not change the other slides. Use the Setup rules.
 Section label: Start here
 Role tag: For everyone (Grey)
 Title: Find your role, then follow your steps
@@ -130,7 +138,7 @@ Speaker notes: Find your role on this slide, then go to the slides listed at the
 ## Slide 4: The whole process on one page
 
 ~~~text
-Create slide 4. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 4. Do not change the other slides. Use the Setup rules.
 Section label: Start here
 Role tag: For everyone (Grey)
 Title: The whole process on one page
@@ -168,7 +176,7 @@ This is the whole process. The developer owns steps 1, 2, and 5. The publisher o
 ## Slide 5: Have these five things ready first
 
 ~~~text
-Create slide 5. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 5. Do not change the other slides. Use the Setup rules.
 Section label: Before you start
 Role tag: For everyone (Grey)
 Title: Have these five things ready first
@@ -191,7 +199,7 @@ Speaker notes: Get these five things in place before the first report. The links
 Put your real group names in place of the words in [brackets] before you send this one.
 
 ~~~text
-Create slide 6. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 6. Do not change the other slides. Use the Setup rules.
 Section label: Before you start
 Role tag: For everyone (Grey)
 Title: Each role gets only the access it needs
@@ -220,7 +228,7 @@ This table shows the access for each role. Developers can write to the repositor
 ## Slide 7: Know which file to use, and where
 
 ~~~text
-Create slide 7. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 7. Do not change the other slides. Use the Setup rules.
 Section label: Before you start
 Role tag: For everyone (Grey)
 Title: Know which file to use, and where
@@ -252,7 +260,7 @@ Two file types appear in this guide. The .pbit is the template. It keeps the que
 ## Slide 8: Build the report and save a template
 
 ~~~text
-Create slide 8. Use the Setup rules and the Step layout.
+Add a new slide at the end of this deck. It is slide 8. Do not change the other slides. Use the Setup rules and the Step layout.
 Section label: Step 1 of 8
 Role tag and role colour: Report developer (Blue)
 Title: Build the report and save a template
@@ -283,7 +291,7 @@ Speaker notes: The developer builds the report in Power BI Desktop inside the VD
 ## Slide 9: Upload the template to GitHub
 
 ~~~text
-Create slide 9. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 9. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 2 of 8
 Role tag and role colour: Report developer (Blue)
 Title: Upload the template to GitHub
@@ -314,7 +322,7 @@ Speaker notes: Open the repository from the VDI, choose Add file and Upload file
 ## Slide 10: Download the template from GitHub
 
 ~~~text
-Create slide 10. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 10. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 3 of 8
 Role tag and role colour: Report publisher (Green)
 Title: Download the template from GitHub
@@ -343,7 +351,7 @@ Speaker notes: The publisher opens the same repository on the local desktop, sel
 ## Slide 11: Open the template and save it as a .pbix
 
 ~~~text
-Create slide 11. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 11. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 4 of 8, part 1 of 4
 Role tag and role colour: Report publisher (Green)
 Title: Open the template and save it as a .pbix
@@ -374,7 +382,7 @@ Speaker notes: A template opens as a new, untitled report. Power BI does not acc
 ## Slide 12: Turn off data export before you publish
 
 ~~~text
-Create slide 12. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 12. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 4 of 8, part 2 of 4
 Role tag and role colour: Report publisher (Green)
 Title: Turn off data export before you publish
@@ -405,7 +413,7 @@ Speaker notes: The full name of the option is: Don’t allow end users to export
 ## Slide 13: Publish the report to staging
 
 ~~~text
-Create slide 13. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 13. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 4 of 8, part 3 of 4
 Role tag and role colour: Report publisher (Green)
 Title: Publish the report to staging
@@ -435,7 +443,7 @@ Speaker notes: Before publishing, check two things: the file is saved as a .pbix
 ## Slide 14: Connect the staging report to its data
 
 ~~~text
-Create slide 14. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 14. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 4 of 8, part 4 of 4
 Role tag and role colour: Report publisher (Green)
 Title: Connect the staging report to its data
@@ -466,7 +474,7 @@ Speaker notes: In the workspace, the report and the semantic model usually have 
 ## Slide 15: Test the report in staging
 
 ~~~text
-Create slide 15. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 15. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 5 of 8
 Role tag and role colour: Report developer (Blue)
 Title: Test the report in staging
@@ -498,7 +506,7 @@ Speaker notes: The developer tests both the functionality and the look and feel.
 Put where your team records approvals in place of [approval channel].
 
 ~~~text
-Create slide 16. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 16. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 6 of 8
 Role tag and role colour: Business user (Purple)
 Title: Review the report and approve it
@@ -527,7 +535,7 @@ Speaker notes: The business user checks the functionality and the look and feel,
 ## Slide 17: Deploy the approved report to production
 
 ~~~text
-Create slide 17. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 17. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 7 of 8, part 1 of 3
 Role tag and role colour: Report publisher (Green)
 Title: Deploy the approved report to production
@@ -557,7 +565,7 @@ Speaker notes: Log in, open Workspaces, and choose Deployment pipelines at the b
 ## Slide 18: Connect and refresh in production
 
 ~~~text
-Create slide 18. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 18. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 7 of 8, part 2 of 3
 Role tag and role colour: Report publisher (Green)
 Title: Connect and refresh in production
@@ -588,7 +596,7 @@ Speaker notes: These are the same clicks as in staging, with two differences: us
 ## Slide 19: Set the refresh schedule
 
 ~~~text
-Create slide 19. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 19. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 7 of 8, part 3 of 3
 Role tag and role colour: Report publisher (Green)
 Title: Set the refresh schedule
@@ -619,7 +627,7 @@ Speaker notes: Open the settings of the semantic model in production, expand Ref
 ## Slide 20: Open the report in production
 
 ~~~text
-Create slide 20. Use the Setup rules and the Step layout, the same as slide 8.
+Add a new slide at the end of this deck. It is slide 20. Do not change the other slides. Use the Setup rules and the Step layout, the same as slide 8.
 Section label: Step 8 of 8
 Role tag and role colour: Report consumer (Amber)
 Title: Open the report in production
@@ -648,7 +656,7 @@ Speaker notes: Readers open the production workspace and select the report. Choo
 ## Slide 21: When something goes wrong, start here
 
 ~~~text
-Create slide 21. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 21. Do not change the other slides. Use the Setup rules.
 Section label: Reference
 Role tag: For everyone (Grey)
 Title: When something goes wrong, start here
@@ -671,7 +679,7 @@ Speaker notes: These are the problems teams are most likely to meet. Most come f
 ## Slide 22: Check these before you call it done
 
 ~~~text
-Create slide 22. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 22. Do not change the other slides. Use the Setup rules.
 Section label: Reference
 Role tag: For everyone (Grey)
 Title: Check these before you call it done
@@ -710,7 +718,7 @@ Speaker notes: Use this as the final check. Each list belongs to one role. The r
 After this slide is built, replace each [link] with your internal link, and [support channel] with your contact.
 
 ~~~text
-Create slide 23. Use the Setup rules.
+Add a new slide at the end of this deck. It is slide 23. Do not change the other slides. Use the Setup rules.
 Section label: Reference
 Role tag: For everyone (Grey)
 Title: Resources
